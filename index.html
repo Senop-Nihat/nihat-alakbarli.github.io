@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nihat Alakbarli | Portfolio</title>
+  <title>Nihat Alakbarli | Cybersecurity Portfolio</title>
   <style>
     body {
       margin: 0;
-      font-family: Arial, sans-serif;
+      font-family: "Segoe UI", Arial, sans-serif;
       background-color: #0d1117;
       color: #c9d1d9;
     }
@@ -16,22 +16,32 @@
       padding: 40px 20px;
       text-align: center;
     }
+    header img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 3px solid #58a6ff;
+    }
     header h1 {
-      margin: 0;
-      font-size: 2.5rem;
+      margin: 15px 0 5px 0;
+      font-size: 2.2rem;
     }
     header p {
-      font-size: 1.2rem;
+      font-size: 1.1rem;
       color: #58a6ff;
+    }
+    nav {
+      margin-top: 15px;
     }
     nav a {
       color: #58a6ff;
-      margin: 0 10px;
+      margin: 0 12px;
       text-decoration: none;
+      font-weight: bold;
     }
     section {
       padding: 40px 20px;
-      max-width: 900px;
+      max-width: 1000px;
       margin: auto;
     }
     h2 {
@@ -44,7 +54,7 @@
       padding: 0;
     }
     li {
-      margin: 10px 0;
+      margin: 8px 0;
     }
     .timeline {
       border-left: 2px solid #58a6ff;
@@ -67,6 +77,11 @@
       border-radius: 5px;
       text-decoration: none;
       font-weight: bold;
+    }
+    .contact-info {
+      margin-top: 15px;
+      font-size: 0.95rem;
+      color: #8b949e;
     }
     .contact-form input, .contact-form textarea {
       width: 100%;
@@ -91,8 +106,13 @@
 <body>
 
 <header>
+  <img src="profile.jpg" alt="Nihat Alakbarli">
   <h1>Nihat Alakbarli</h1>
   <p>Junior SOC Analyst | Business Development Specialist</p>
+  <div class="contact-info">
+    📞 +994-50-254-41-00 | 📧 <a href="mailto:nihat.alekber@gmail.com" style="color:#58a6ff;">nihat.alekber@gmail.com</a><br>
+    📍 Sabail district, Baku | <a href="https://www.linkedin.com/in/nihat-alakbarli-3615441ba/" style="color:#58a6ff;">LinkedIn</a>
+  </div>
   <nav>
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
@@ -106,9 +126,10 @@
 <section id="about">
   <h2>About Me</h2>
   <p>
-    I am passionate about cybersecurity and digital forensics, with hands-on experience in 
-    network and application security checks, vulnerability identification, and incident response.
-    Skilled in tools such as FTK Imager, Autopsy, Wazuh, Splunk, and Wireshark.
+    As a Junior SOC and Business Development Specialist within the cybersecurity industry, I have gained
+    hands-on experience in conducting network and application checks, identifying vulnerabilities, and
+    performing digital forensics after incidents. Skilled in FTK Imager, Autopsy, Wazuh, Splunk, and Wireshark,
+    with experience in malware analysis and incident response.
   </p>
   <a class="button" href="Nihat_Alakbarli_CV.pdf" download>Download CV</a>
 </section>
@@ -116,11 +137,12 @@
 <section id="skills">
   <h2>Technical Skills</h2>
   <ul>
-    <li>Cybersecurity: Blue Teaming, OWASP Top 10, MITRE ATT&CK, SIEM/SOAR</li>
-    <li>Tools: Splunk, Wazuh, FTK Imager, Wireshark</li>
+    <li>Cyber Security: Blue Teaming, OWASP Top 10, MITRE ATT&CK, SIEM/SOAR</li>
     <li>Programming: Python, Java</li>
-    <li>OS: Kali Linux, Windows, Ubuntu</li>
+    <li>Operating Systems: Kali Linux, Windows, Ubuntu</li>
     <li>Networking: TCP/IP, OSI Model, DNS, DHCP, HTTP</li>
+    <li>Security: Encryption, firewalls, IDS/IPS, XDR/EDR</li>
+    <li>Tools: Splunk, Wazuh, FTK Imager, Wireshark</li>
   </ul>
 </section>
 
@@ -130,7 +152,7 @@
     <div><b>Tutor AZ MMC</b> – IT Project Manager / CEO (2021–2023)</div>
     <div><b>Morpho MMC</b> – IT Project Manager (2022)</div>
     <div><b>CyberNet</b> – IT Specialist Intern (2019–2020)</div>
-    <div><b>SAT Math Tutor</b> (2017–Present)</div>
+    <div><b>SAT Math Tutor</b> – Individual Instructor (2017–Present)</div>
   </div>
 </section>
 
@@ -138,17 +160,19 @@
   <h2>Certifications</h2>
   <ul>
     <li>CyberSecurity Essentials – DefScope</li>
+    <li>TryHackMe Platform – Top 1%</li>
     <li>Digital Forensics Essentials – Udemy</li>
-    <li>Advent of Cyber – TryHackMe</li>
+    <li>Advent of Cyber 3 – TryHackMe</li>
+    <li>SOC1 Learning Path – Let’s Defend</li>
   </ul>
 </section>
 
 <section id="education">
   <h2>Education</h2>
   <ul>
-    <li>ADA University – BSc Computer Engineering</li>
-    <li>Technion – Cyber Security (Blue Team)</li>
-    <li>University of Latvia – Erasmus Program</li>
+    <li>ADA University – BSc Computer Engineering (2016–2021)</li>
+    <li>University of Latvia – Erasmus Program (2020)</li>
+    <li>Technion Israel Institute of Technology – Cyber Security (Blue Team) (2023–2024)</li>
   </ul>
 </section>
 
